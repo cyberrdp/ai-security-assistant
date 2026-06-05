@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Security Analyst Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Security Analyst Assistant</h1>
+
+        <p class="subtitle">
+            Paste a CVE, IOC, SIEM alert, suspicious log, or security finding below.
+        </p>
+
+        <form method="POST">
+            <textarea 
+                name="security_input" 
+                placeholder="Example: Multiple failed login attempts from IP 185.220.101.1 targeting admin account..."
+                required>{{ user_input }}</textarea>
+
+            <button type="submit">Analyze</button>
+        </form>
+
+        {% if analysis_result %}
+        <div class="result-box">
+            <h2>Analysis Result</h2>
+            <pre>{{ analysis_result }}</pre>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>

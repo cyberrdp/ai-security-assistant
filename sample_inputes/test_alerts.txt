@@ -1,0 +1,11 @@
+TEST ALERT 1:
+Multiple failed login attempts detected for user admin from IP address 185.220.101.1. The source IP attempted 48 logins within 3 minutes and then successfully authenticated.
+
+TEST ALERT 2:
+Suspicious PowerShell command executed on workstation WIN-22: powershell.exe -EncodedCommand JABjAGwAaQBlAG4AdAAgAD0AIABOAGUAdwAtAE8AYgBqAGUAYwB0
+
+TEST ALERT 3:
+CVE-2024-3094 was detected on a Linux server running xz Utils version 5.6.1.
+
+TEST ALERT 4:
+User received an email with a suspicious attachment named invoice_update.exe from an unknown sender.
